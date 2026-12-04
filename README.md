@@ -1,5 +1,7 @@
 # HackHub: Online Competition & Hackathon Management System
 
+# Prashant Kanwal - 2501730468 , Kunal-2501730423 , yash-2501730474
+
 React + Vite + Tailwind frontend, Node/Express backend, MySQL, **session-based auth (no JWT anywhere)**, RBAC for Admin / Judge / Participant.
 
 ## Status of this code
